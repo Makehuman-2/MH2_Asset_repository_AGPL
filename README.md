@@ -10,3 +10,4 @@ Please note that all asset packs in the zip downloads that are listed as legacy 
 - Legacy-AGPL_hair_set1
 - Legacy-AGPL_jewellery_set1
 - Legacy-bsom_astronaut_kit_agpl
+- Legacy-historical_cultural_pk_AGPL(a large pack of historical and cultural clothing and armor)
