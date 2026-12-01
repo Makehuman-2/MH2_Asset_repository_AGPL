@@ -31,6 +31,14 @@
       "type": "clothes",
       "base": "hm08",
       "size": 1.56
+    },
+    "legacy-historical_cultural_pk_AGPL.zip": {
+      "descr": "Legacy AGPL Wonder Woman Classical set by Duarteemerich)",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/legacy-historical_cultural_pk_AGPL.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/ag_historical_culture_demo.png",
+      "type": "clothes",
+      "base": "hm08",
+      "size": 75.4
     }
   }
 }
