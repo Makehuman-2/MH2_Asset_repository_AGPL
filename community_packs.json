@@ -33,12 +33,28 @@
       "size": 1.56
     },
     "legacy-historical_cultural_pk_AGPL.zip": {
-      "descr": "Legacy AGPL Wonder Woman Classical set by Duarteemerich)",
+      "descr": "Legacy AGPL Classic/historical and cultural pack",
       "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/legacy-historical_cultural_pk_AGPL.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/ag_historical_culture_demo.png",
       "type": "clothes",
       "base": "hm08",
       "size": 75.4
+    },
+    "hm08-AGPL_hair_set.zip": {
+      "descr": "Legacy AGPL Community Hair Set (AGPL License Pool) updated to pbr and fixed for errors and missing items",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/hm08-AGPL_hair_set.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/agpl_hair_demo.png",
+      "type": "hair",
+      "base": "hm08",
+      "size": 92.9
+    },
+    "hm08-historical_cultural_pk_AGPL.zip": {
+      "descr": "Legacy AGPL Classic/historical and cultural pack updated to pbr and checked/fixed errors",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/hm08-historical_cultural_pk_AGPL.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/ag_historical_culture_demo.png",
+      "type": "clothes",
+      "base": "hm08",
+      "size": 77.2
     }
   }
 }
