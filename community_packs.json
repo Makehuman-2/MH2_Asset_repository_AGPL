@@ -1,7 +1,7 @@
 {
   "packs": {
     "legacy-bsom_astronaut_kit_agpl.zip": {
-      "descr": "Grinsgold: Darth Vader Complete Suit Mesh (AGPL License Pool)",
+      "descr": "BSOM Astronaut kit (AGPL License Pool)",
       "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/legacy-bsom_astronaut_kit_agpl.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/bsom_astro_demo.png",
       "type": "clothes",
@@ -55,6 +55,30 @@
       "type": "clothes",
       "base": "hm08",
       "size": 77.2
+    },
+    "hm08-DUclassic_ww_set_agpl.zip": {
+      "descr": "Legacy AGPL Wonder Woman Classical set by Duarteemerich fixed and upgraded to pbr materials",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/hm08-DUclassic_ww_set_agpl.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/DU_classic_ww_demo.png",
+      "type": "clothes",
+      "base": "hm08",
+      "size": 3.06
+    },
+    "hm08-bsom_astronaut_kit_agpl.zip": {
+      "descr": "BSOM astronaut kit fixed and upgraded to pbr materials (AGPL License Pool)",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/hm08-bsom_astronaut_kit_agpl.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/bsom_astro_demo.png",
+      "type": "clothes",
+      "base": "hm08",
+      "size": 1.62
+    },
+    "hm08-AGPL_jewellery_set.zip": {
+      "descr": "Legacy AGPL Community Jewellery Set fixed and upgraded to pbr materials(AGPL License Pool)",
+      "url": "Makehuman-2/MH2_Asset_repository_AGPL/releases/download/AGPL/hm08-AGPL_jewellery_set.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_repository_AGPL/blob/main/reference/agpl_jewellery_demo.png",
+      "type": "clothes",
+      "base": "hm08",
+      "size": 2.09
     }
   }
 }
