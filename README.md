@@ -13,3 +13,6 @@ Please note that all asset packs in the zip downloads that are listed as legacy 
 - Legacy-historical_cultural_pk_AGPL(a large pack of historical and cultural clothing and armor)
 - hm08-AGPL hair set 1(updated to pbr and fixed)
 - hm08-AGPL Cultural and Historical pack(updated to pbr and fixed)
+- hm08-AGPL Jewellery pack-(fixed and upgraded to pbr)
+- hm08-Vintage Wonder Woman Kit by Duarteemerich.(fixed and ugpraded to pbr)
+- hm08-bsom_astronaut_kit_agpl(heavily fixed and upgraded to pbr)
